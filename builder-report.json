@@ -38,9 +38,9 @@
   "Google Maps embed shows a grey frame in this VM's headless Chromium (known VM artifact per Day 19 note - live embeds render real tiles); the 'Open in Google Maps' fallback link is present and visible."
  ],
  "github": {
-  "commit_full": "e4761c5a76dd3190c4ac8008eeef0050e86c188e",
-  "commit_short": "e4761c5",
-  "note": "Push 1 ab2f52f (site); push 2 4a04c9c (added builder-report.json); push 3 e4761c5 (synced final builder-report.json with corrected Mr Crunch flag). Fix push 2026-11-28: replaced 7 colliding photos + alt text + this report (commit SHA to be recorded here after push).",
+  "commit_full": "1e61224f70293418071eeede880329c516e3a7da",
+  "commit_short": "1e61224",
+  "note": "Push 1 ab2f52f (site); push 2 4a04c9c (added builder-report.json); push 3 e4761c5 (synced final builder-report.json with corrected Mr Crunch flag). Fix push 2026-11-28 1e61224 (16 files: 14 replacement images + index.html alt text + this report). This local file now records the fix push; a second push syncs this record to the repo.",
   "repo": "https://github.com/afnankhadim5750/hujra-restaurant-mingora-mockup",
   "research_and_design_dna_in_repo": false
  },
@@ -115,6 +115,6 @@
    "final_log_audit": "Stem-normalised Counter over all 75 design-log entries: only duplicate stem is the known pre-existing photo-1504754524776 (Shabang/Alaf Laila, flagged, not this fix). All 7 old Hujra IDs now count 1 (their original owners only)."
   },
   "note": "During this fix the design log changed underfoot: Tasty Foods Attock City's two colliding IDs (18601877, 39536491) were replaced in the log by another fix with 9609854/32825909. Observation (not a stem collision): Tasty's new hero 9609854 is from the same Pexels photo session as this fix's biryani-steel pick 9609840 (different shot, different handi/composition, egg in one) — stem-clean and visually distinct, flagged for the coordinator's awareness.",
-  "github_commit_pending": "to be filled after re-push"
+  "github_commit": "1e61224f70293418071eeede880329c516e3a7da"
  }
 }
